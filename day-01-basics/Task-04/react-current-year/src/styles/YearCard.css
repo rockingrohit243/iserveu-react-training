@@ -1,0 +1,54 @@
+/* Background */
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+}
+
+/* Centering */
+.year-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Glass card */
+.year-card {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.1);
+  padding: 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.year-card:hover {
+  transform: scale(1.05);
+}
+
+/* Title */
+.title {
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+/* Year (highlight) */
+.year {
+  font-size: 60px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #00c6ff, #0072ff);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+/* Subtitle */
+.subtitle {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #ddd;
+}

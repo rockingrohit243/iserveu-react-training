@@ -1,0 +1,68 @@
+.profile-list {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    padding: 40px;
+    background: radial-gradient(circle at 20% 10%, #ffe6f0 0%, #f5daff 30%, #d5e8ff 100%);
+    min-height: 100vh;
+}
+
+.profile-card {
+    width: 340px;
+    padding: 30px;
+    border-radius: 25px;
+    text-align: center;
+    background: linear-gradient(135deg, #f9f7ff 0%, #f7fdff 25%, #d8f5ff 75%, #f0e8ff 100%);
+    border: 2px solid rgba(133, 104, 255, 0.45);
+    box-shadow: 0 12px 30px rgba(55, 118, 225, 0.2);
+    margin: 20px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.profile-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    box-shadow: 0 18px 35px rgba(55, 118, 255, 0.35);
+}
+
+.profile-card:hover {
+    transform: translateY(-10px);
+}
+
+.avatar {
+    width: 140px;
+    height: 140px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.profile-card h2 {
+    color: #1e3c72;
+}
+
+.role {
+    color: #2a5298;
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.desc {
+    font-size: 14px;
+    color: #555;
+    margin: 10px 0 15px;
+}
+
+.profile-card button {
+    padding: 8px 18px;
+    border: none;
+    border-radius: 20px;
+    background: #2a5298;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.profile-card button:hover {
+    background: #1e3c72;
+}
