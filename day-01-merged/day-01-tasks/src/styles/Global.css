@@ -1,0 +1,147 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: linear-gradient(135deg, #141e30, #243b55);
+  color: white;
+}
+
+/* Container */
+.container {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+/* Title */
+.main-title {
+  font-size: 40px;
+  margin-bottom: 25px;
+  animation: fadeDown 1s ease;
+}
+
+.intro-section {
+  margin-bottom: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Styled List */
+.tech-list {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 0;
+}
+
+.tech-list li {
+  width: 420px;
+  /* wider = cleaner layout */
+}
+
+.tech-list li:hover {
+  background: #00c6ff;
+  color: black;
+  transform: translateY(-5px);
+}
+
+.grid {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  /* ✅ makes cards equal height */
+  gap: 30px;
+  flex-wrap: wrap;
+  margin-top: 40px;
+  /* ✅ spacing from list */
+}
+
+.card,
+.profile-card,
+.year-card {
+  min-height: 200px;
+  /* ✅ ensures equal height */
+}
+
+.card:hover,
+.profile-card:hover,
+.year-card:hover {
+  transform: translateY(-10px) scale(1.03);
+}
+
+/* Animations */
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.tech-list {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  align-items: center;
+}
+
+/* Each item */
+.tech-list li {
+  display: flex;
+  justify-content: space-between;
+  width: 350px;
+
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px 20px;
+  border-radius: 15px;
+
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+/* Hover effect */
+.tech-list li:hover {
+  transform: scale(1.05);
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+}
+
+/* Left side (site name) */
+.site {
+  font-weight: bold;
+}
+
+/* Right side (description) */
+.desc {
+  font-size: 13px;
+  opacity: 0.8;
+}
+
+.tech-list li {
+  animation: fadeUp 0.6s ease;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.container {
+  padding: 40px 20px;
+  text-align: center;
+  min-height: 100vh;
+  /* ✅ FIX */
+}

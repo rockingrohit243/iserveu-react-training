@@ -1,0 +1,7 @@
+.card {
+  background: linear-gradient(135deg, #00c6ff, #0072ff);
+  padding: 25px;
+  border-radius: 20px;
+  width: 260px;
+  color: white;
+}

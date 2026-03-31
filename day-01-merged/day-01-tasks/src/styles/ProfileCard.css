@@ -1,0 +1,22 @@
+.profile-card {
+    background: white;
+    color: black;
+    padding: 25px;
+    border-radius: 20px;
+    width: 260px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.avatar {
+    width: 96px;
+    height: 96px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #00c6ff;
+    margin-bottom: 12px;
+}
+
+.profile-card:hover {
+    box-shadow: 0 15px 40px rgba(0, 198, 255, 0.5);
+}
