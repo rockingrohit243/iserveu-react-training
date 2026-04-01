@@ -1,0 +1,173 @@
+/* 🌌 Elegant Dark Background */
+
+/* 🌙 DARK THEME */
+.dark {
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e2e8f0;
+    min-height: 100vh;
+}
+
+/* ☀️ LIGHT THEME */
+.light {
+    background: #f1f5f9;
+    color: #0f172a;
+    min-height: 100vh;
+}
+
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background: linear-gradient(135deg, #0f172a, #020617);
+    color: #e2e8f0;
+}
+
+/* ✨ Container Layout */
+.container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+/* 🌟 Smooth Animation */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* 🎴 Card (Glass + Clean) */
+.card {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    border-radius: 18px;
+    padding: 24px;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+
+    transition: all 0.3s ease;
+    animation: fadeIn 0.6s ease;
+}
+
+/* 🚀 Card Hover */
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+/* 💎 Button (Premium Gradient) */
+.button {
+    padding: 10px 20px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    font-weight: 600;
+    color: white;
+
+    background: linear-gradient(135deg, #6366f1, #ec4899);
+    transition: all 0.3s ease;
+}
+
+/* Custom button (for props demo only) */
+.custom-btn {
+    background: none;
+    /* remove gradient */
+}
+
+/* ✨ Button Hover */
+.button:hover {
+    transform: scale(1.05);
+    box-shadow: 0 5px 20px rgba(236, 72, 153, 0.5);
+}
+
+/* 🧊 Input */
+input {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    width: 100%;
+    margin-top: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+    color: white;
+}
+
+/* ✨ Headings */
+h1 {
+    text-align: center;
+    font-size: 2.8rem;
+    margin-top: 20px;
+
+    background: linear-gradient(90deg, #6366f1, #ec4899);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+h2 {
+    color: #22d3ee;
+}
+
+
+/* Traffic light container */
+/* Horizontal traffic light */
+.light-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+
+    background: #111;
+    padding: 12px 16px;
+    border-radius: 20px;
+
+    width: fit-content;
+    height: auto;
+    /* 🔥 prevents stretching */
+    margin: 15px auto;
+}
+
+/* Small circular lights */
+.signal-light {
+    width: 22px;
+    height: 22px;
+
+    min-width: 22px;
+
+    min-height: 22px;
+
+    max-width: 22px;
+
+    max-height: 22px;
+
+    border-radius: 50%;
+
+    background: #333;
+    opacity: 0.3;
+
+    flex: 0 0 auto;
+
+}
+
+/* Active states */
+.signal-light.red.active {
+    background: red;
+    opacity: 100;
+    box-shadow: 0 0 10px red;
+}
+
+.signal-light.yellow.active {
+    background: yellow;
+    opacity: 100;
+    box-shadow: 0 0 10px yellow;
+}
+
+.signal-light.green.active {
+    background: green;
+    opacity: 100;
+    box-shadow: 0 0 10px green;
+}
